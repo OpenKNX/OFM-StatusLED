@@ -50,7 +50,7 @@
             <Parameters>
               <Union SizeInBit="32">
                 <Memory CodeSegment="%AID%_RS-04-00000" Offset="0" BitOffset="0" />
-                <Parameter Id="%AID%_UP-%TT%00001" Name="VisibleChannels"        Offset="0" BitOffset="0" ParameterType="%AID%_PT-SLEDNumChannels"  Text="Verfügbare Kanäle" Value="%SLED_NumChannelsDefault%" SuffixText=" von %N%" />
+                <Parameter Id="%AID%_UP-%TT%00001" Name="VisibleChannels"        Offset="0" BitOffset="0" ParameterType="%AID%_PT-SLEDNumChannels"  Text="Verfügbare Kanäle" Value="%SLED_NumChannelsDefault%" SuffixText=" von %N%" op:hardwareDefault="true" />
               </Union>
             </Parameters>
             <ParameterRefs>
@@ -62,7 +62,7 @@
             </ComObjectRefs>
           </Static>
           <Dynamic>
-            <Channel Id="%AID%_CH-%PREFIX%" Number="%PREFIX%" Name="Main" Text="Status LEDs" HelpContext="SLED-Dokumentation" Icon="led-on">
+            <Channel Id="%AID%_CH-%PREFIX%" Number="%PREFIX%" Name="Main" Text="Status LEDs" HelpContext="SLED-Dokumentation" Icon="led-on" op:hardwareDefault="true">
               <ParameterBlock Id="%AID%_PB-nnn" Name="Basic" Text="Allgemein" Icon="cog-outline" HelpContext="SLED-Dokumentation">
                 <!-- Version -->                                
                 <ParameterSeparator Id="%AID%_PS-nnn" Text="StatusLED" UIHint="Headline" />
